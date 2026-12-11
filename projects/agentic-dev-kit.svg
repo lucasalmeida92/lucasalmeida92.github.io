@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="agentic-dev-kit">
+  <rect width="400" height="500" fill="#24312C"/>
+  <rect x="36" y="36" width="328" height="428" rx="8" fill="none" stroke="#8EAE98" stroke-width="1.5"/>
+  <text x="200" y="210" text-anchor="middle" fill="#EFE4C4" font-family="Georgia, 'Times New Roman', serif" font-size="34" letter-spacing="0.08em">agentic</text>
+  <text x="200" y="268" text-anchor="middle" fill="#C5D8C8" font-family="Georgia, 'Times New Roman', serif" font-size="34" letter-spacing="0.08em">dev-kit</text>
+  <line x1="140" y1="300" x2="260" y2="300" stroke="#3F6F5E" stroke-width="2"/>
+</svg>
